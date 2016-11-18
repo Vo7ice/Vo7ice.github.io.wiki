@@ -1,6 +1,8 @@
 # 知识点
-- 记录遇到的问题所需要的知识
+  - 记录遇到的问题所需要的知识
+
 -------
+
 ## 动画
 - [Animation动画详解](http://blog.csdn.net/column/details/harvic2animation.html)
 - [Android5.0 水波控件RippleDrawable简析](http://blog.csdn.net/ttjjjpf/article/details/43644785)
