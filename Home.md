@@ -1,8 +1,8 @@
 # 欢迎来到 `Vo7ice` 的个人 wiki！
 ## Coding
-  - Android 学习
-  - Python 学习
-  - JavaScript 学习
+  - [Android 学习](./Android 学习)
+  - [Python 学习](./Python 学习)
+  - [JavaScript 学习](./JavaScript 学习)
 
 ## Gaming
   - Dota2
