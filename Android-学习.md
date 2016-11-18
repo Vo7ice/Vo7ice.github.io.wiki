@@ -1,10 +1,11 @@
 # 知识点
 - 记录遇到的问题所需要的知识
-- -------
+-------
 ## 动画
 - [Animation动画详解](http://blog.csdn.net/column/details/harvic2animation.html)
 - [Android5.0 水波控件RippleDrawable简析](http://blog.csdn.net/ttjjjpf/article/details/43644785)
 - [Android L Ripple标记的使用](http://www.cnblogs.com/carlo/p/4795424.html)
+
 # Tip
 - 修改默认加密手机:修改fstab.in中的flag ~~FLAG_FDE_TYPE~~ /或修改device\mediatek\ [project]\ fstab.{ro.hardware} forceencrypt->encrypt
 - 自定义控件属性时:
