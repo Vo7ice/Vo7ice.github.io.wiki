@@ -8,6 +8,20 @@
 - [Android5.0 水波控件RippleDrawable简析](http://blog.csdn.net/ttjjjpf/article/details/43644785)
 - [Android L Ripple标记的使用](http://www.cnblogs.com/carlo/p/4795424.html)
 
+## MotionEvent
+### 坐标系
+  1. `View`提供的获取坐标方法
+    - `getTop()`: 获取到的是`View`自身的顶边到其父布局顶边的距离
+    - `getLeft()`: 获取到的是`View`自身的左边到其父布局左边的距离
+    - `getRight()`: 获取到的是`View`自身的右边到其父布局左边的距离
+    - `getBottom()`: 获取到的是`View`自身的底边到其父布局顶边的距离
+
+  2. `MotionEvent`提供的方法
+    - `getX()`: 获取点击事件距离控件左边的距离,即视图坐标
+    - `getY()`: 获取点击事件距离控件顶边的距离,即视图坐标
+    - `getRawX()`: 获取点击事件距离整个屏幕顶边的距离,即绝对坐标
+    - `getRawY()`: 获取点击事件距离整个屏幕左边的距离,即绝对坐标
+
 # Tip
 - 修改默认加密手机:修改fstab.in中的flag ~~FLAG_FDE_TYPE~~ /或修改device\mediatek\ [project]\ fstab.{ro.hardware} forceencrypt->encrypt
 - 自定义控件属性时:
@@ -77,3 +91,11 @@
 
 ## Material Icon
   - [icomoon](https://icomoon.io/app/#/select)
+  - [iconfont](http://www.iconfont.cn/plus)
+  - [material UP](https://material.uplabs.com/)
+  - [Android Material 材料风格图标LOGO生成器](http://jaqen.me/mdpub/)
+
+## 技术blog主
+  - [gityuan](http://gityuan.com/)
+  - [zjutkz](http://zjutkz.net/)
+  - [Android图形处理-百变Paint](http://www.haotianyi.win/2016/11/android%E5%9B%BE%E5%BD%A2%E5%A4%84%E7%90%86-%E7%99%BE%E5%8F%98paint/)
