@@ -89,6 +89,16 @@
   1. 自动导包失效
     清除缓存並重启(`File`-->`Invalidate Cache\Restart...`)
   2. [Android studio最实用快捷键](https://segmentfault.com/a/1190000006816791)
+  3. Android studio使用android.os.SystemProperties方法
+
+  ``` 
+  在Moudul的build.gradle中定义这个jar包路径,编译进应用中
+  def getLayoutLibPath() {
+     return "${android.getSdkDirectory().getAbsolutePath()}" + "/platforms/" +
+            android.compileSdkVersion + "/data/layoutlib.jar"
+  }
+  provided files(getLayoutLibPath())
+  ```
 
 ## Material Icon
   - [icomoon](https://icomoon.io/app/#/select)
